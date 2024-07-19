@@ -44,11 +44,11 @@ Sustainable agricultural practices, such as crop rotation and organic farming, c
 ## Discover Kohlu: Your Trusted Source for Quality Flax Seeds
 
 At Kohlu, we pride ourselves on offering premium flax seeds that are sourced from sustainable and nutrient-rich environments. Our commitment to quality ensures that every product maintains its nutritional integrity, providing you with the best possible benefits of flax seeds.
-Explore our range of flax seed products, including whole seeds and ground flax seed options, perfect for enhancing your daily nutrition and well-being. Whether you're looking to boost your omega-3 intake or add fiber to your diet, [Kohlu](https://ekohlu.com/) flax seeds are the ideal choice.
+Explore our range of flax seed products, including whole seeds and ground flax seed options, perfect for enhancing your daily nutrition and well-being. Whether you're looking to boost your omega-3 intake or add fiber to your diet, Kohlu flax seeds are the ideal choice.
 
 ![flaxseedpackaging](https://github.com/user-attachments/assets/cd6fab6b-989c-49c5-b3b7-e2edb0569552)
 
-Visit Kohlu today to discover more about our flax seed offerings and to experience the Kohlu difference firsthand.
+Visit [Kohlu](https://ekohlu.com/) today to discover more about our flax seed offerings and to experience the Kohlu difference firsthand.
 
 ### Can I eat flax seeds directly?
 Yes, you can eat flaxseeds directly, but it's often recommended to consume them ground rather than whole. Whole flaxseeds may pass through your digestive system undigested, which means you won't get the full nutritional benefits. Ground flaxseeds are easier for your body to digest and absorb.
