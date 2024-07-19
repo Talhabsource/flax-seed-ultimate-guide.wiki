@@ -1,4 +1,4 @@
-# Embracing the Benefits of Flax Seeds: Nutrition, Sustainability, and Health
+# Embracing the Benefits of Flax Seeds: Nutrition, Sustainability, and Health | Kohlu
 
 Flax seed, also known as linseed, is a small, brown or golden seed derived from the flax plant (Linum usitatissimum). This plant is one of the oldest cultivated crops, with a history that dates back to ancient civilizations. The seeds are highly valued for their rich nutritional content, including essential fatty acids, fiber, and various vitamins and minerals.
 
