@@ -6,7 +6,7 @@ Flax seed, also known as linseed, is a small, brown or golden seed derived from 
 
 ## Importance and Relevance of Flax Seed
 ### Health Benefits
-Flax seeds offer a myriad of health benefits. They are known to improve digestive health due to their high fiber content, support heart health by providing omega-3 fatty acids, and may reduce the risk of certain cancers due to their lignan content. Start your journey to better health with [flax seeds](https://ekohlu.com/product/flaxseeds/) from our trusted store.
+Flax seeds offer a myriad of health benefits. They are known to improve digestive health due to their high fiber content, support heart health by providing omega-3 fatty acids, and may reduce the risk of certain cancers due to their lignan content. Start your journey to better health with [flax seed](https://ekohlu.com/product/flaxseeds/) from our trusted store.
 
 ### Economic Impact
 The cultivation and sale of flax seed contribute significantly to the agricultural economy. They are used in various products, including dietary supplements, baked goods, and pet food, providing income for farmers and businesses.
